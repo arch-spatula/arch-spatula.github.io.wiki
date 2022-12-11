@@ -1,7 +1,10 @@
 Welcome to the arch-spatula.github.io wiki!
 
+https://astro.build/
 
 https://arch-spatula.github.io/
+
+https://github.com/arch-spatula/astro-tutorial
 
 # 디자인 컨샙
 
