@@ -22,3 +22,7 @@ https://astro.build/themes/details/astro-paper/
 https://astro.build/themes/details/blog/
 
 RSS
+
+https://www.markdownguide.org/cheat-sheet/
+
+https://assemble.io/docs/YAML-front-matter.html
