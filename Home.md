@@ -14,3 +14,8 @@ https://docs.astro.build/en/guides/deploy/github/
 
 
 https://astro.build/themes/details/astro-paper/
+
+
+https://astro.build/themes/details/blog/
+
+RSS
