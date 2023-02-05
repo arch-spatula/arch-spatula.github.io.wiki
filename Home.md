@@ -35,6 +35,8 @@ https://assemble.io/docs/YAML-front-matter.html
 |`Fix`|버그 픽스|
 |`Refactor`|동일한 기능에 최적화 or 네이밍 수정|
 |`Chore`|잡일|
+|`Post`|아티클 발간|
+|`Repost`|아티클 수정|
 
 ```txt
 (태그이름), 제목 #이슈번호
